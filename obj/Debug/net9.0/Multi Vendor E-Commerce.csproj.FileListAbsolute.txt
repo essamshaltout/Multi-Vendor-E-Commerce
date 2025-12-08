@@ -1,0 +1,148 @@
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\appsettings.Development.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.staticwebassets.endpoints.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.exe
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\appsettings.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.deps.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.runtimeconfig.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.pdb
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Humanizer.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Build.Locator.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Configuration.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Configuration.FileExtensions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Json.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.FileProviders.Physical.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.FileSystemGlobbing.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Microsoft.OpenApi.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Mono.TextTemplating.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\MySqlConnector.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.CodeDom.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Composition.Convention.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Composition.Hosting.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Composition.Runtime.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Composition.TypedParts.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\System.Text.Json.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.csproj.AssemblyReference.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\rpswa.dswa.cache.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.GeneratedMSBuildEditorConfig.editorconfig
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.AssemblyInfoInputs.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.AssemblyInfo.cs
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.csproj.CoreCompileInputs.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.MvcApplicationPartsAssemblyInfo.cs
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.MvcApplicationPartsAssemblyInfo.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\rjimswa.dswa.cache.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\scopedcss\bundle\Multi Vendor E-Commerce.styles.css
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\staticwebassets.build.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\staticwebassets.build.json.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\staticwebassets.development.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Ve.12150FAE.Up2Date
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\refint\Multi Vendor E-Commerce.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.pdb
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.genruntimeconfig.cache
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\ref\Multi Vendor E-Commerce.dll
