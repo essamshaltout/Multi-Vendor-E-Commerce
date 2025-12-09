@@ -1,7 +1,7 @@
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\appsettings.Development.json
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\appsettings.json
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.staticwebassets.endpoints.json
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.exe
-E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\appsettings.json
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.deps.json
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.runtimeconfig.json
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Multi Vendor E-Commerce.dll

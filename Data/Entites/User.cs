@@ -13,7 +13,7 @@ namespace Multi_Vendor_E_Commerce.Data.Entites
         public DateTime CreatedAt { set; get; }
         public DateTime UpdatedAt { set; get; }
         public bool IsActive { set; get; }
-        public UserRole Role { set; get; }
+        public string Role { set; get; }
 
         public virtual Vendor? Vendor { set; get; }
         public virtual ICollection<Order> Orders { set; get; } = new List<Order>();
