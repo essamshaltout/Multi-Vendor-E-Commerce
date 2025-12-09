@@ -146,3 +146,12 @@ E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commer
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.pdb
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\Multi Vendor E-Commerce.genruntimeconfig.cache
 E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\obj\Debug\net9.0\ref\Multi Vendor E-Commerce.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.AspNetCore.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Extensions.Hosting.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Extensions.Logging.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Formatting.Compact.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Settings.Configuration.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Sinks.Console.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Sinks.Debug.dll
+E:\Essam\Engineering\Post Graduation\ASP.NET Core\Programs\Multi Vendor E-Commerce\bin\Debug\net9.0\Serilog.Sinks.File.dll

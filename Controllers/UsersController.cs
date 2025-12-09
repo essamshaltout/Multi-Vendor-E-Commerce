@@ -4,6 +4,7 @@ using Microsoft.EntityFrameworkCore;
 using Multi_Vendor_E_Commerce;
 using Multi_Vendor_E_Commerce.Data.Entites;
 using Multi_Vendor_E_Commerce.Enums;
+using Multi_Vendor_E_Commerce.Filters;
 
 namespace Multi_Vendor_E_Commerce.Controllers
 {
@@ -29,6 +30,7 @@ namespace Multi_Vendor_E_Commerce.Controllers
 
         // GET: api/Users/5
         [HttpGet("{id}")]
+        [LogSensetiveAction]
         public async Task<ActionResult<User>> GetUser(int id)
         {
             var user = await _context.Users.FindAsync(id);
