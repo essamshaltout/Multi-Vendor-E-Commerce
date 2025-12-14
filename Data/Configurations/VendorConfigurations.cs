@@ -11,9 +11,11 @@ namespace Multi_Vendor_E_Commerce.Data.Configurations
         {
             builder.ToTable("Vendors");
             builder.HasKey(a => a.VendorId);
-            builder.Property(a => a.VendorId).HasColumnName("vendor_id").ValueGeneratedOnAdd();
+            builder.Property(a => a.VendorId).HasColumnName("vendor_id").UseMySqlIdentityColumn();
             builder.Property(a => a.CreatedAt).HasColumnName("created_at");
             builder.Property(a => a.UpdatedAt).HasColumnName("updated_at");
+            builder.Property(a => a.UserId).HasColumnName("user_id");
+
         }
     }
 }

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Multi Vendor E-Commerce")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+418ae706b7681aed4b470d8d6ecf4076b8777ed9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d54d4d37abead6cd934a497dbac745da19fddd10")]
 [assembly: System.Reflection.AssemblyProductAttribute("Multi Vendor E-Commerce")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Multi Vendor E-Commerce")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

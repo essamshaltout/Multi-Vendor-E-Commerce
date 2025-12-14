@@ -11,7 +11,7 @@ namespace Multi_Vendor_E_Commerce.Data.Entites
         public string Description { get; set; }
         public int Stock {  get; set; }
         public int Price { get; set; }
-        public ProductStatus Status { get; set; }
+        public string Status { get; set; }
         public DateTime CreatedAt {  get; set; }
         public DateTime UpdatedAt { get; set; }
 

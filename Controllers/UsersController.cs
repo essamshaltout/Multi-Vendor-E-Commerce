@@ -10,8 +10,8 @@ namespace Multi_Vendor_E_Commerce.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
-    [Authorize]
-    [Authorize(Roles = "Admin")]
+    //[Authorize]
+    //[Authorize(Roles = "Admin")]
     public class UsersController : ControllerBase
     {
         private readonly AppDbContext _context;

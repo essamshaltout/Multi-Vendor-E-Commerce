@@ -10,7 +10,7 @@ namespace Multi_Vendor_E_Commerce.Data.Entites
         public int Amount { get; set; }
         public string TransactionRef { get; set; }
         public DateTime PaidAt { get; set; }
-        public PaymentStatus PaymentStatus { get; set; }
+        public string PaymentStatus { get; set; }
 
         // F_K
 

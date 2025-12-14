@@ -10,8 +10,8 @@ namespace Multi_Vendor_E_Commerce.Data.Entites
         public DateTime CreatedAt { get; set; }
         public DateTime UpdatedAt { get; set; }
         public int TotalAmount { get; set; }
-        public PaymentStatus PaymentStatus { get; set; }
-        public OrderStatus OrderStatus { get; set; }
+        public string PaymentStatus { get; set; }
+        public string OrderStatus { get; set; }
 
         // F_K
         public int UserId { get; set; }

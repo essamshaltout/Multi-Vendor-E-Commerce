@@ -10,7 +10,7 @@ namespace Multi_Vendor_E_Commerce.Data.Entites
         public string Name { get; set; }
         public string Description { get; set; }
         public string Address { get; set; }
-        public VendorStatus Status { get; set; }
+        public String Status { get; set; }
         public DateTime CreatedAt { set; get; }
         public DateTime UpdatedAt { set; get; }
 

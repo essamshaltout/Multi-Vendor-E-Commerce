@@ -42,7 +42,8 @@ builder.Services.AddAuthentication()
 
 var connectionString = builder.Configuration.GetSection("ConnectionString").Value;
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString))
+    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString)).LogTo(Console.WriteLine, LogLevel.Information)
+    .EnableSensitiveDataLogging()
 );
 
 Log.Logger = new LoggerConfiguration()
